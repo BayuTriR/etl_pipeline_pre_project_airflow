@@ -47,29 +47,29 @@ PROJECT_ROOT/
 ```
 
 ## Teknologi & Dependensi
-Core Runtime & Driver: Python 3.11, PostgreSQL 
-Orchestration & Infrastructure: Apache Airflow, Docker, Docker Compose 
-Database Connector: SQLAlchemy, Psycopg2-binary 
+Core Runtime & Driver: Python 3.11, PostgreSQL  
+Orchestration & Infrastructure: Apache Airflow, Docker, Docker Compose   
+Database Connector: SQLAlchemy, Psycopg2-binary  
 
 ## Prasyarat Sistem
-Sebelum menjalankan proyek ini, pastikan komputer Anda sudah terinstal: 
-Docker Desktop (Termasuk Docker Compose) 
-Git (Opsional untuk klon repositori) 
+Sebelum menjalankan proyek ini, pastikan komputer Anda sudah terinstal:  
+Docker Desktop (Termasuk Docker Compose)  
+Git (Opsional untuk klon repositori)  
 
 ## Cara Penggunaan (Docker & Python)
-1. Klon Repositori Ini
+1. Klon Repositori Ini  
     ```bash
     git clone <url_repository_anda>
     cd <nama_folder_proyek>
-2. Jalankan Menggunakan Docker Compose  
+2. Jalankan Menggunakan Docker Compose    
     ```bash
     docker compose up --build -d
 3. Akses Airflow Web UI  
-    Buka browser dan akses: http://localhost:8080 
+    Buka browser dan akses: http://localhost:8080  
     Login menggunakan kredensial default Airflow (airflow / airflow).
-4. Memeriksa Hasil Output
-    Airflow UI: Aktifkan DAG taxi_pipeline_etl dan jalankan (Trigger DAG), lalu pastikan seluruh task menunjukkan status hijau (Success). 
-    Database PostgreSQL: Periksa tabel pada skema silver dan gold melalui klien database (seperti DBeaver atau pgAdmin) untuk melihat hasil transformasi data. 
+4. Memeriksa Hasil Output  
+    Airflow UI: Aktifkan DAG taxi_pipeline_etl dan jalankan (Trigger DAG), lalu pastikan seluruh task menunjukkan status hijau (Success).  
+    Database PostgreSQL: Periksa tabel pada skema silver dan gold melalui klien database (seperti DBeaver atau pgAdmin) untuk melihat hasil transformasi data.  
 
 ## Detail Alur Kerja Medallion Pipeline
 1. Inisialisasi & Skema (01_schema.sql)  
