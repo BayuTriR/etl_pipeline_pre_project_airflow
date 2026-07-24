@@ -171,6 +171,7 @@ SET
     airport_fee             = COALESCE(airport_fee, -999);
 
 ALTER TABLE silver.taxi_trips_cleaned 
+ADD COLUMN trip_id SERIAL PRIMARY KEY,
 ALTER COLUMN vendor_id SET NOT NULL,
 ALTER COLUMN tpep_pickup_datetime SET NOT NULL,
 ALTER COLUMN tpep_dropoff_datetime SET NOT NULL,
