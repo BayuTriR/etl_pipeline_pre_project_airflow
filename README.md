@@ -37,7 +37,7 @@ PROJECT_ROOT/
 │   ├── load_to_db.py                   # Logika eksekusi data loading ke Bronze layer
 │   ├── transform.py                    # Eksekutor skrip SQL transformasi Silver/Gold
 │   └── quality_check.py                # Modul validasi aturan kualitas data
-├── .env.example                        # Template konfigurasi variabel lingkungan
+├── .env                                # Template konfigurasi variabel lingkungan
 ├── .dockerignore                       # Daftar berkas/folder yang diabaikan oleh Docker
 ├── .gitignore                          # Daftar berkas/folder yang diabaikan oleh Git
 ├── docker-compose.yaml                 # Orkestrasi kontainer Airflow & PostgreSQL
