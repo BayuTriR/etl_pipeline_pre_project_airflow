@@ -109,6 +109,7 @@ LEFT JOIN silver.taxi_zones l_pu ON t.pulocation_id = l_pu.location_id
 LEFT JOIN silver.taxi_zones l_do ON t.dolocation_id = l_do.location_id
 )
 SELECT 
+    ROW_NUMBER() OVER () AS trip_id,
     vendor_id, 
     tpep_pickup_datetime, 
     tpep_dropoff_datetime, 
@@ -171,7 +172,7 @@ SET
     airport_fee             = COALESCE(airport_fee, -999);
 
 ALTER TABLE silver.taxi_trips_cleaned 
-ADD COLUMN trip_id SERIAL PRIMARY KEY,
+ADD PRIMARY KEY (trip_id),
 ALTER COLUMN vendor_id SET NOT NULL,
 ALTER COLUMN tpep_pickup_datetime SET NOT NULL,
 ALTER COLUMN tpep_dropoff_datetime SET NOT NULL,
