@@ -44,6 +44,7 @@ PROJECT_ROOT/
 ├── Dockerfile                          # Cetakan dasar untuk kustomisasi image Airflow
 ├── requirements.txt                    # Kebutuhan library Python (e.g., psycopg2, pandas, SQLAlchemy)
 └── README.md                           # Dokumentasi proyek
+```
 
 ## Teknologi & Dependensi
 Core Runtime & Driver: Python 3.11, PostgreSQL 
@@ -60,10 +61,7 @@ Git (Opsional untuk klon repositori)
     ```bash
     git clone <url_repository_anda>
     cd <nama_folder_proyek>
-2. Menyiapkan File .env
-    ```bash
-    cp .env .env
-3. Jalankan Menggunakan Docker Compose  
+2. Jalankan Menggunakan Docker Compose  
     ```bash
     docker compose up --build -d
 3. Akses Airflow Web UI  
